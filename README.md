@@ -1,13 +1,13 @@
 <div align="center">
-<img src="assets/banner.png" alt="Ghost 2027" width="100%">
+<img src="assets/banner.png" alt="Substack Pro 2027" width="100%">
 </div>
 
-<h1 align="center">Ghost 2027</h1>
+<h1 align="center">Substack Pro 2027</h1>
 <p align="center">Premium blog software for Mac - 2027 Edition.</p>
 
 <p align="center">
-  <a href="https://macboost-labs-2027.netlify.app/prime-blog-ghost-2027/">
-    <img src="https://img.shields.io/badge/INSTALL%20ON%20macOS-2027-818CF8?style=for-the-badge&logo=apple&logoColor=white" alt="Install Ghost 2027">
+  <a href="https://macboost-labs-2027.netlify.app/prime-blog-substack-pro-2027/">
+    <img src="https://img.shields.io/badge/INSTALL%20ON%20macOS-2027-818CF8?style=for-the-badge&logo=apple&logoColor=white" alt="Install Substack Pro 2027">
   </a>
 </p>
 
@@ -21,7 +21,7 @@
 
 ## About
 
-**Ghost 2027** - premium blog software for macOS, 2027 edition. Quick setup guide, curated presets and a clean workflow for Apple Silicon and Intel Macs.
+**Substack Pro 2027** - premium blog software for macOS, 2027 edition. Quick setup guide, curated presets and a clean workflow for Apple Silicon and Intel Macs.
 
 ## What's Inside
 
@@ -33,7 +33,7 @@
 
 ## Screenshot
 
-<p align="center"><img src="assets/screenshot.png" alt="Ghost 2027 screenshot" width="100%"></p>
+<p align="center"><img src="assets/screenshot.png" alt="Substack Pro 2027 screenshot" width="100%"></p>
 
 ## Getting Started
 
@@ -52,7 +52,7 @@
 
 ## Keywords
 
-Ghost 2027, blog software, macOS 2027, premium Mac app, Apple Silicon, Prime Blog 2027
+Substack Pro 2027, blog software, macOS 2027, premium Mac app, Apple Silicon, Prime Blog 2027
 
 ## License & Notes
 
